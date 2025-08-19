@@ -1,0 +1,417 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  img {
+    width: 100%;
+  }
+  .clr {
+    clear: both;
+  }
+  li{
+    list-style: none;
+  }
+  .container{
+    width: 90%;
+    margin: auto;
+  }
+  .french_restaurant {
+  height: 650px;
+  background-image: url(http://www.engage.veented.com/restaurant/wp-content/uploads/sites/3/2017/04/shutterstock_277750193.jpg);
+  background-size: cover;
+  overflow: hidden;
+  }
+  .french_restaurant .best_restaurant{
+   text-align: center;
+   width: 50%;
+   margin: auto;
+   margin-top: 45px;
+  }
+  .french_restaurant .img{
+  width: 60%;
+  }
+  .french_restaurant .best_restaurant h1{
+    color: #fff;
+    font-size: 76px;
+    font-family: alegreya;
+    margin: 0 0 15px;
+  }
+  .french_restaurant .best_restaurant p{
+    color: #fff;
+    font-size: 40px;
+    font-family: Dancing Script;
+    margin: 20px 0;
+  }
+  .french_restaurant .best_restaurant .btn{
+    padding: 15px 28px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-family: alegreya sans;
+    font-weight: 600;
+    margin: 20px 10px;
+  }
+  .french_restaurant .best_restaurant .btn1{
+   background-color: #C1AB84;
+    border: solid #C1AB84 2px;
+    color: #fff
+  }
+  .french_restaurant .best_restaurant .btn2{
+    color: #101010;
+    border: solid 2px #fff ;
+  }
+  .family_business {
+   
+    width: 90%;
+    margin: auto;
+    padding: 70px 0;
+
+  }
+  .family_business .we{
+    width: 50%;
+    float: left;
+  }
+  .family_business .we img{
+   max-width: 500px;
+  padding-left: 80px;
+  }
+ 
+  .family_business h2{
+    color: #253048;
+    font-size: 36px;
+    font-family: alegreya;
+    margin-top: 90px ;
+  }
+.family_business h3{
+    color: #C1AB84;
+    font-size: 28px;
+    font-family: Dancing Script;
+    margin: 15px 0;
+}
+.family_business p{
+    color: #686868;
+    font-size: 18px;
+    font-family: alegreya sans;
+    line-height: 1.7;
+    margin-bottom: 10px;
+    padding-right: 100px;
+}
+.family_business li{
+    color: #686868;
+    font-size: 18px;
+    font-family: alegreya sans;
+    line-height: 4;
+    
+}
+.family_business i{
+    background-color: #C1AB84;
+    color: #fff;
+    margin: 0 10px 0 0;
+    border: #C1AB84 solid 10px;
+    border-radius: 100%;
+    font-size: 20px;
+    padding: 10px;
+}
+.wanna {
+    background-color: #f8f8f8;
+}
+.reviewers {
+    width: 90%;
+    margin: auto; 
+    padding: 70px;  
+}
+.like {
+    width: 50%;
+    float: left;
+}
+.reviewers h2{
+    color: #253048;
+    font-size: 36px;
+    font-family: alegreya;
+    margin-bottom: 15px;
+}
+.reviewers h3{
+    color: #C1AB84;
+    font-size: 28px;
+    font-family: Dancing Script;
+    margin-bottom: 50px;
+}
+.reviewers p{
+    color: #686868;
+    font-size: 18px;
+    font-family: algereya sana;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+.reviewers li{
+    color: #686868;
+    font-size: 18px;
+    font-family: algereya sana;
+    line-height: 2;
+}
+.reviewers i{
+    border: #C1AB84 ;
+    color: #C1AB84;
+    margin: 0 10px 0 0 ;
+}
+.flex_img {
+    background-image: url(http://www.engage.veented.com/restaurant/wp-content/uploads/sites/3/2017/04/shutterstock_280369721.jpg?id=609);
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+   
+}
+.our{ 
+    background-color: #f8f8f8;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+.flag{
+    width: 90%;
+    margin: auto;
+}
+.dishes {
+ text-align: center;
+}
+.flag .meals {
+    width: 33.333%;
+    float: left;
+    text-align: center;
+}
+.flag h2{
+    color: #253048;
+    font-size: 36px;
+    font-family: Alegreya;
+    margin-bottom: 15px;
+}
+.flag h3{
+    color: #C1AB84;
+    font-size: 28px;
+    font-family: Dancing Script;
+    margin-bottom: 20px;
+}
+.flag .meals img{
+    padding: 20px;
+    border-radius: 5px;
+}
+.flag .meals h4{
+    color: #253048;
+    font-size: 21px;
+    font-family: Alegreya;
+    margin: 5px 0 20px 0;
+}
+.flag .meals p{
+    color: #686868;
+    font-size: 18px;
+    font-family: Alegreya Sans;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+.flag button{
+    padding: 11px 20px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-family: alegreya sans;
+    font-weight: 600;
+    margin: 20px 10px;
+    border: #C1AB84 solid 2px;
+    color: #fff;
+    background-color: #C1AB84;
+}
+.our_testimonials {
+    background-image: url(http://www.engage.veented.com/restaurant/wp-content/uploads/sites/3/2017/04/shutterstock_277750193.jpg);
+    height: 600px;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+.our_testimonials .per {
+width: 80%;
+margin: auto;
+margin-top: 150px;
+text-align: center;
+}
+.our_testimonials .comment {
+color: #fff;
+font-size: 40px;
+}
+.our_testimonials .comment {
+    border: none;
+}
+.our_testimonials h3{
+    color: #fff;
+    font-family: Alegreya;
+    font-size: 30px;
+    margin: 27px 0;
+}
+.our_testimonials p{
+    color: #fff;
+    font-size: 27px;
+    font-family: Alegreya Sans;
+    line-height: 1.5;
+}
+.our_testimonials div{
+    color: #fff;
+    font-size: 18px;
+    font-family: Alegreya Sans;
+    margin: 20px 0;
+}
+.our_testimonials i{
+    border: #f8f8f8 solid 2px;
+    border-radius: 100%;
+    margin: 0 10px;
+}
+.where {
+    width: 90%;
+    margin: auto;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+.where iframe{
+    width: 100%;
+}
+.where .we_are {
+    width: 50%;
+    float: left;
+}
+.where h2{
+    color: #253048;
+    font-size: 36px;
+    font-family: Alegreya;
+    margin-bottom: 25px;
+}
+.where p{
+    color: #686868;
+    font-size: 18px;
+    font-family: Alegreya Sans;
+    padding: 20px 0px;
+    line-height: 1.5;
+}
+.where li{
+    color: #686868;
+    font-size: 18px;
+    font-family: Alegreya Sans;
+    line-height: 3;
+}
+.where i{
+    color: #fff;
+    border: #C1AB84 solid 2px;
+    background-color: #C1AB84;
+    margin: 0 10px 0 0 ;
+    border-radius: 100%;
+    font-size: 30px;
+}
+.i_am {
+    background-color: #403D38;
+    background-image: url(http://www.engage.veented.com/restaurant/wp-content/themes/engage/img/contact-details-map.png);
+    background-repeat: no-repeat;
+    background-position: 1000px;
+    opacity: .9;
+}
+.about_us {
+    width: 90%;
+    margin: auto;
+    margin-top: 70px;
+    padding-top: 70px;
+    padding-bottom: 70px;
+
+}
+
+.about_us .link {
+    width: 25%;
+    float: left;
+    padding: 20px;
+}
+.about_us h4{
+    color: #fff;
+    font-size: 20px;
+    font-family: Alegreya;
+    margin: 0 0 25px;
+}
+.about_us p{
+    color: #696969;
+    font-size: 16px;
+    font-family: Alegreya Sans;
+    margin: 0 10px 20px;
+}
+.about_us li{
+    color: #696969;
+    font-size: 16px;
+    font-family: Alegreya Sans;
+    line-height: 3;
+    border-bottom: #696969 solid 0.5px;
+}
+.about_us i{
+    color: #696969;
+    margin: 0 10px 0 0;
+}
+.copy {
+    width: 100%;
+    margin: auto;
+    text-align: center;
+    background-color: #353330;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+.copy img{
+     width: 30%;
+}
+.copy p{
+    color: #777777;
+    font-size: 18px;
+    font-family: Alegreya Sans;
+    padding: 15px 0;
+}
+.copy i{
+    background-color: #484540;
+    border: solid 2px #484540;
+    font-size: 30px;
+    border-radius: 100%;
+    color: #fff;
+}
+@media screen and (max-width: 600px){
+
+    .french_restaurant {
+        width: 100%;
+        height: 450px;
+    }
+    .french_restaurant .family_business img{
+        width: 100%;
+        height: auto;
+    }
+    .french_restaurant .best_restaurant h1{
+        font-size: 45px;
+    }
+    .french_restaurant .best_restaurant p {
+        font-size: 25px;
+    }
+    .french_restaurant .best_restaurant .btn {
+        font-size: 14px;
+        margin: 3px 2px;
+        padding: 9px 8px;
+    }
+    .family_business .we {
+        width: 100%;
+    }
+    .family_business .we img{
+        padding-left: 0;
+    }
+    .family_business h2{
+        font-size: 28px;
+        text-align: center;
+    }
+    .family_business h3{
+        font-size: 22px;
+        padding:0 10px;
+    }
+    .family_business p{
+        font-size: 18px;
+        padding: 10px;
+
+    }
+    .family_business li{
+        padding: 0px 10px;
+    }
+
+}
